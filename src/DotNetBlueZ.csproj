@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>HashtagChris.DotNetBlueZ</RootNamespace>
   </PropertyGroup>
 
@@ -19,8 +19,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Tmds.DBus" Version="0.7.0" />
-    <DotNetCliToolReference Include="Tmds.DBus.Tool" Version="0.7.0" />
+    <PackageReference Include="Tmds.DBus" />
   </ItemGroup>
 
 </Project>
